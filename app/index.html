@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal or No Deal — Black Friday Truth Check</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals, checked one by one, with a verdict on each: real deal, price trick, or wait.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">BLACK FRIDAY &middot; CYBER MONDAY 2026</p>
+  <h1>Deal or No Deal</h1>
+  <p class="tagline">The Black Friday Truth Check. Every deal below was read from a real store page or a deals source that names the store — then put through a verdict: is it really a deal, or did the price just go up first?</p>
+  <p class="stamp" id="checked-stamp">All prices re-checked 27 Nov 2026, 16:25 WIB.</p>
+</header>
+
+<section class="stats" id="stats" aria-label="Summary"></section>
+
+<main>
+  <section class="radar" aria-label="Price-trick radar">
+    <h2>Price-Trick Radar</h2>
+    <p class="section-note">These deals wear a big "was" price that the item rarely sells at. The headline discount looks huge; the real saving is much smaller. We still list them — with the trick called out.</p>
+    <div id="radar-list"></div>
+  </section>
+
+  <section class="finder" aria-label="Deal finder">
+    <h2>Find your deal</h2>
+    <div class="controls">
+      <label>Search <input id="search" type="search" placeholder="Try &ldquo;AirPods&rdquo;, &ldquo;TV&rdquo;, &ldquo;LEGO&rdquo;&hellip;"></label>
+      <label>Category
+        <select id="category"><option value="all">All categories</option></select>
+      </label>
+      <label>Store
+        <select id="store"><option value="all">All stores</option></select>
+      </label>
+      <label>Min. discount
+        <select id="min-discount">
+          <option value="any">Any discount</option>
+          <option value="30">30% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Verdict
+        <select id="verdict">
+          <option value="all">All verdicts</option>
+          <option value="real">Real deals only</option>
+          <option value="trick">Price tricks only</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="saved">Money saved (most first)</option>
+          <option value="pct">Discount % (biggest first)</option>
+          <option value="price-asc">Price (lowest first)</option>
+          <option value="price-desc">Price (highest first)</option>
+        </select>
+      </label>
+    </div>
+    <p class="count" id="result-count"></p>
+    <div class="grid" id="deal-grid"></div>
+  </section>
+
+  <section class="how" aria-label="How the verdicts work">
+    <h2>How a verdict is decided</h2>
+    <ul>
+      <li><span class="badge real">REAL DEAL</span> — 30% or more off list, or 15–29% off while still saving $100 or more in real money.</li>
+      <li><span class="badge wait">TUNGGU DULU</span> — a small cut. The price may drop further on Cyber Monday, or another store may beat it.</li>
+      <li><span class="badge trick">HARGA NAIK DULU</span> — the "usual price" is a list price the item rarely sells at, so the headline discount overstates the saving.</li>
+    </ul>
+    <p>Every card shows its sale price, its usual price, the discount, the dollars saved, the store, a link to the store, when it was checked, and the source that showed the price. Prices change fast in Black Friday week — always confirm the price at the store before you buy.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Deal or No Deal — Black Friday Truth Check. All prices were checked against their cited sources on 27 Nov 2026. Store links open the store's own search for that product. Prices and stock can change; the store's price at checkout is the one that counts.</p>
+  <p>Black Friday 27 Nov 2026 &middot; Cyber Monday 30 Nov 2026</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
